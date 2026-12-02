@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>AisakuHub — TikTok callback</title></head>
+<body style="background:#0d3a2e;color:#e8f5f1;font-family:system-ui,sans-serif;text-align:center;padding:60px 20px">
+<h1 style="color:#5febd5">AisakuHub × TikTok</h1>
+<p>Callback OAuth TikTok. Jika kamu melihat halaman ini setelah login, salin kode di URL bar ke aplikasi AisakuHub.</p>
+<p id="code" style="font-family:monospace;color:#5febd5"></p>
+<script>
+  const q = new URLSearchParams(location.search);
+  const c = q.get("code") || q.get("state") || "";
+  if (c) document.getElementById("code").textContent = "code/state: " + c;
+</script>
+</body>
+</html>
